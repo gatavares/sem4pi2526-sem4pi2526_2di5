@@ -1,5 +1,13 @@
 # Project AIControl
 
+## Note
+
+This repository is a personal mirror of the original academic repository, published for portfolio purposes.
+
+The original project is hosted within the [ISEP/DEI organization](https://github.com/Departamento-de-Engenharia-Informatica). Due to Git hosting limitations, only the Git history (source code, commits, branches, and tags) could be preserved when creating this personal copy. Repository-specific features such as Issues, Pull Requests, Projects, Discussions, and other collaboration metadata are not transferable and are therefore not available here.
+
+The implementation and development history contained in this repository remain authentic and accurately represent my contribution to the project.
+
 ## 1. Description of the Project
 
 **Project AIControl** (developed for the startup AlSafe) is a comprehensive flight management and air traffic simulation prototype designed to modernize obsolete flight control infrastructures. The system provides a scalable, multi-component architecture to manage, validate, and simulate complex aeronautical operations.
